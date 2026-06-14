@@ -1,0 +1,442 @@
+text,intent
+open chrome,open_app
+launch chrome,open_app
+start chrome,open_app
+run chrome,open_app
+open google chrome,open_app
+open browser,open_app
+launch browser,open_app
+start browser,open_app
+open my browser,open_app
+run browser,open_app
+open calculator,open_app
+launch calculator,open_app
+start calculator,open_app
+run calculator,open_app
+open calc,open_app
+open notepad,open_app
+launch notepad,open_app
+start notepad,open_app
+run notepad,open_app
+open text editor,open_app
+what time is it,get_time
+tell me the time,get_time
+current time,get_time
+show time,get_time
+can you tell the time,get_time
+what's the time,get_time
+give me the current time,get_time
+time now,get_time
+tell current time,get_time
+show current time,get_time
+what is today's date,get_date
+tell me the date,get_date
+current date,get_date
+today date,get_date
+what's today's date,get_date
+give me today's date,get_date
+show today's date,get_date
+tell current date,get_date
+what date is it,get_date
+date today,get_date
+search python,search_web
+search machine learning,search_web
+search artificial intelligence,search_web
+google artificial intelligence,search_web
+google python tutorial,search_web
+google machine learning,search_web
+find python tutorial,search_web
+find machine learning course,search_web
+look up python,search_web
+look up artificial intelligence,search_web
+youtube python tutorial,search_web
+youtube machine learning,search_web
+youtube ai videos,search_web
+search youtube for python,search_web
+search youtube for ai,search_web
+wikipedia machine learning,search_web
+wikipedia python,search_web
+search wikipedia for ai,search_web
+find python on wikipedia,search_web
+look up machine learning on wikipedia,search_web
+shutdown computer,shutdown
+shutdown pc,shutdown
+turn off computer,shutdown
+power off computer,shutdown
+switch off computer,shutdown
+shut down my pc,shutdown
+shutdown system,shutdown
+turn off my laptop,shutdown
+restart computer,restart
+restart pc,restart
+reboot computer,restart
+reboot pc,restart
+restart system,restart
+restart my laptop,restart
+restart windows,restart
+lock computer,lock
+lock pc,lock
+lock my computer,lock
+lock my laptop,lock
+secure my computer,lock
+sleep computer,sleep
+sleep pc,sleep
+put computer to sleep,sleep
+put my laptop to sleep,sleep
+sleep mode,sleep
+logout user,logout
+log out user,logout
+logout computer,logout
+sign out user,logout
+sign me out,logout
+exit application,exit
+close assistant,exit
+quit assistant,exit
+stop assistant,exit
+goodbye assistant,exit
+bye jarvis,exit
+exit jarvis,exit
+restart the computer,restart
+restart my computer,restart
+restart the laptop,restart
+reboot the computer,restart
+reboot my laptop,restart
+reboot the system,restart
+restart windows,restart
+restart machine,restart
+please restart the pc,restart
+can you restart my computer,restart
+logout,logout
+log me out,logout
+log me out of windows,logout
+logout from computer,logout
+logout from pc,logout
+sign out,logout
+sign me out,logout
+sign me out of windows,logout
+please sign me out,logout
+can you log me out,logout
+what's the current time,get_time
+tell me current time,get_time
+show current time,get_time
+time please,get_time
+current time please,get_time
+can you tell the time,get_time
+give me the current time,get_time
+what time is it now,get_time
+time now,get_time
+show me the time,get_time
+hey jarvis,wake_word
+hello jarvis,wake_word
+ok jarvis,wake_word
+jarvis,wake_word
+wake up jarvis,wake_word
+open chrome please,open_app
+can you open chrome,open_app
+please open chrome,open_app
+start chrome browser,open_app
+launch my browser,open_app
+open the browser,open_app
+run the browser,open_app
+bring up chrome,open_app
+open internet,open_app
+open google browser,open_app
+open calculator please,open_app
+can you open calculator,open_app
+launch calculator app,open_app
+start calculator application,open_app
+bring up calculator,open_app
+open calc application,open_app
+run calculator for me,open_app
+open notepad please,open_app
+can you open notepad,open_app
+launch notepad app,open_app
+start notepad application,open_app
+bring up notepad,open_app
+open text editor please,open_app
+run notepad for me,open_app
+open command prompt,open_app
+launch command prompt,open_app
+open cmd,open_app
+start cmd,open_app
+open terminal,open_app
+launch terminal,open_app
+open file explorer,open_app
+launch file explorer,open_app
+open explorer,open_app
+start file explorer,open_app
+open windows explorer,open_app
+open visual studio code,open_app
+launch visual studio code,open_app
+start vscode,open_app
+open vscode,open_app
+run vscode,open_app
+search python programming,search_web
+search python course,search_web
+search python tutorials online,search_web
+search machine learning tutorials,search_web
+search artificial intelligence tutorials,search_web
+search data science tutorials,search_web
+find python tutorials,search_web
+find machine learning tutorials,search_web
+find artificial intelligence tutorials,search_web
+find data science tutorials,search_web
+look up python programming,search_web
+look up machine learning,search_web
+look up artificial intelligence,search_web
+look up data science,search_web
+google python programming language,search_web
+google machine learning course,search_web
+google artificial intelligence concepts,search_web
+google data science projects,search_web
+search the web for python,search_web
+search the internet for python,search_web
+search online for python,search_web
+search online for machine learning,search_web
+search online for artificial intelligence,search_web
+search online for data science,search_web
+find information about python,search_web
+find information about machine learning,search_web
+find information about artificial intelligence,search_web
+find information about data science,search_web
+search youtube for python programming,search_web
+search youtube for python course,search_web
+search youtube for machine learning tutorials,search_web
+search youtube for artificial intelligence tutorials,search_web
+play python programming videos,search_web
+play machine learning videos on youtube,search_web
+play artificial intelligence videos,search_web
+show python tutorials on youtube,search_web
+show machine learning tutorials on youtube,search_web
+open youtube and search python,search_web
+open youtube and search machine learning,search_web
+open youtube and search artificial intelligence,search_web
+search wikipedia for python programming,search_web
+search wikipedia for machine learning concepts,search_web
+search wikipedia for artificial intelligence,search_web
+search wikipedia for data science,search_web
+look up python in wikipedia,search_web
+look up machine learning in wikipedia,search_web
+look up artificial intelligence in wikipedia,search_web
+find python article on wikipedia,search_web
+find machine learning article on wikipedia,search_web
+google latest technology news,search_web
+google programming tutorials,search_web
+google software development tutorials,search_web
+google python interview questions,search_web
+google machine learning interview questions,search_web
+search for coding tutorials,search_web
+search for programming tutorials,search_web
+search for software engineering tutorials,search_web
+find coding resources online,search_web
+find programming resources online,search_web
+open microsoft edge,open_app
+launch microsoft edge,open_app
+start microsoft edge,open_app
+open edge browser,open_app
+run edge browser,open_app
+open chrome browser,open_app
+launch chrome browser,open_app
+start google chrome,open_app
+open internet browser,open_app
+open web browser,open_app
+open my calculator,open_app
+start my calculator,open_app
+launch calc,open_app
+run calc,open_app
+open notes,open_app
+start notes,open_app
+launch text editor,open_app
+run notepad,open_app
+open editor,open_app
+open writing app,open_app
+open edge,open_app
+launch edge,open_app
+open firefox,open_app
+open brave browser,open_app
+open paint,open_app
+launch paint,open_app
+open snipping tool,open_app
+open screenshot tool,open_app
+open settings,open_app
+open windows settings,open_app
+open control panel,open_app
+open task manager,open_app
+launch task manager,open_app
+open powershell,open_app
+launch powershell,open_app
+open windows terminal,open_app
+launch terminal,open_app
+open microsoft word,open_app
+open word,open_app
+launch excel,open_app
+open microsoft excel,open_app
+open powerpoint,open_app
+launch powerpoint,open_app
+open outlook,open_app
+open onenote,open_app
+open teams,open_app
+launch microsoft teams,open_app
+open whatsapp,open_app
+launch whatsapp,open_app
+open spotify,open_app
+launch spotify,open_app
+open discord,open_app
+open slack,open_app
+open zoom,open_app
+open camera,open_app
+open microsoft store,open_app
+open windows store,open_app
+
+what time is it now,get_time
+can you tell me the time,get_time
+tell me current time,get_time
+show me current time,get_time
+give me the current time,get_time
+time please,get_time
+current time please,get_time
+tell me what time it is,get_time
+show the time,get_time
+what's the current time,get_time
+
+what is the date today,get_date
+tell me today's date,get_date
+can you tell me the date,get_date
+show me the date,get_date
+current date please,get_date
+give me today's date,get_date
+date please,get_date
+what day is today,get_date
+tell today's date,get_date
+show current date,get_date
+
+search for python tutorials,search_web
+search for machine learning tutorials,search_web
+search for artificial intelligence,search_web
+find python programming course,search_web
+find machine learning videos,search_web
+google python programming,search_web
+google latest technology news,search_web
+google data science tutorial,search_web
+look up python language,search_web
+look up machine learning concepts,search_web
+search youtube for python tutorial,search_web
+search youtube for machine learning,search_web
+search youtube for artificial intelligence,search_web
+play python tutorial on youtube,search_web
+play machine learning videos,search_web
+search wikipedia for python,search_web
+search wikipedia for machine learning,search_web
+find artificial intelligence on wikipedia,search_web
+look up python on wikipedia,search_web
+open google and search python,search_web
+
+shutdown my computer,shutdown
+shutdown my pc,shutdown
+turn off my computer,shutdown
+turn off my pc,shutdown
+power down computer,shutdown
+power down pc,shutdown
+switch off my computer,shutdown
+switch off my pc,shutdown
+shut down system,shutdown
+please shutdown the computer,shutdown
+
+restart my computer,restart
+restart my pc,restart
+restart laptop,restart
+restart windows,restart
+reboot computer,restart
+reboot my computer,restart
+reboot laptop,restart
+reboot windows,restart
+restart the system,restart
+please restart my computer,restart
+
+lock my pc,lock
+lock my laptop,lock
+secure my computer,lock
+secure my pc,lock
+lock the system,lock
+lock windows,lock
+please lock my computer,lock
+can you lock my pc,lock
+lock this laptop,lock
+lock the computer now,lock
+
+put the computer to sleep,sleep
+put the pc to sleep,sleep
+put my laptop to sleep,sleep
+sleep mode,sleep
+enable sleep mode,sleep
+sleep the computer,sleep
+sleep the laptop,sleep
+go to sleep mode,sleep
+enter sleep mode,sleep
+put system to sleep,sleep
+
+logout from windows,logout
+logout from pc,logout
+logout from laptop,logout
+log me out,logout
+log me out of windows,logout
+sign me out,logout
+sign out from windows,logout
+sign out user,logout
+please logout,logout
+please sign me out,logout
+
+exit assistant,exit
+close assistant,exit
+quit assistant,exit
+stop assistant,exit
+terminate assistant,exit
+goodbye jarvis,exit
+bye assistant,exit
+close the program,exit
+stop listening,exit
+exit the application,exit
+
+open youtube,open_app
+launch youtube,open_app
+open youtube website,open_app
+go to youtube,open_app
+open youtube in browser,open_app
+
+open google,open_app
+launch google,open_app
+go to google,open_app
+open google website,open_app
+
+open wikipedia,open_app
+go to wikipedia,open_app
+launch wikipedia,open_app
+
+what can you do,list_capabilities
+tell me what you can do,list_capabilities
+list your capabilities,list_capabilities
+what are your features,list_capabilities
+how can you help me,list_capabilities
+what can jarvis do,list_capabilities
+what tasks can you perform,list_capabilities
+show me what you can do,list_capabilities
+what are you capable of,list_capabilities
+what can i ask you,list_capabilities
+list commands,list_capabilities
+what commands do you support,list_capabilities
+help,list_capabilities
+can you help me,list_capabilities
+
+search python tutorials in web,search_web
+search python tutorials in web browser,search_web
+search python tutorials on chrome,search_web
+search machine learning in web,search_web
+search machine learning in web browser,search_web
+find python programming in browser,search_web
+look up artificial intelligence on the web,search_web
+search for react tutorials in web,search_web
+search for java tutorials in web browser,search_web
+search data science on chrome,search_web
+search web for python,search_web
+search the web for programming tutorials,search_web
+google python in browser,search_web

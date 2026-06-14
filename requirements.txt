@@ -1,0 +1,9 @@
+SpeechRecognition
+pyttsx3
+PyAudio
+nltk
+spacy
+scikit-learn
+pandas
+numpy
+joblib

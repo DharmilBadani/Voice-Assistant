@@ -1,0 +1,51 @@
+{
+  "intents": [
+    {
+      "tag": "open_app",
+      "patterns": [
+        "open chrome",
+        "launch chrome",
+        "open calculator",
+        "open notepad"
+      ]
+    },
+    {
+      "tag": "get_time",
+      "patterns": [
+        "what time is it",
+        "tell me the time",
+        "current time"
+      ]
+    },
+    {
+      "tag": "get_date",
+      "patterns": [
+        "what is today's date",
+        "tell me the date",
+        "current date"
+      ]
+    },
+    {
+      "tag": "search_web",
+      "patterns": [
+        "search python",
+        "google ai",
+        "youtube tutorial"
+      ]
+    },
+    {
+      "tag": "shutdown",
+      "patterns": [
+        "shutdown computer",
+        "shutdown pc"
+      ]
+    },
+    {
+      "tag": "restart",
+      "patterns": [
+        "restart computer",
+        "restart pc"
+      ]
+    }
+  ]
+}
