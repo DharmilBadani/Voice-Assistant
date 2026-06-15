@@ -1,6 +1,6 @@
 SpeechRecognition
 pyttsx3
-PyAudio
+import pyaudio
 nltk
 spacy
 scikit-learn
