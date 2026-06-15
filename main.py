@@ -105,6 +105,13 @@ CANCELLATION_KEYWORDS = [
     "do not"
 ]
 
+GREETING_KEYWORDS = [
+    "hello",
+    "hi",
+    "hey",
+    "greetings"
+]
+
 
 # ==========================================
 # Confirmation
@@ -229,6 +236,21 @@ def process_command(command, confirmation_callback=None):
 
         speak(
             f"My name is {ASSISTANT_NAME}"
+        )
+
+        return True
+
+    # ======================================
+    # Greeting Check
+    # ======================================
+
+    if any(
+        command == greeting or command.startswith(f"{greeting} ")
+        for greeting in GREETING_KEYWORDS
+    ):
+
+        speak(
+            f"Hello, myself {ASSISTANT_NAME} voice assistant. How may I help you today?"
         )
 
         return True

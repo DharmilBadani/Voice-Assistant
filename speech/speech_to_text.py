@@ -18,10 +18,17 @@ class SpeechToText:
         self.recognizer = sr.Recognizer()
 
         # Improve recognition in noisy environments
-        self.recognizer.energy_threshold = 300
-        self.recognizer.dynamic_energy_threshold = True
+        self.recognizer.energy_threshold = 150
+        self.recognizer.dynamic_energy_threshold = False
+        self.recognizer.pause_threshold = 0.8
         
         self.is_calibrated = False
+
+        # List all available microphones to the console for debugging
+        print("\n--- Available Microphones ---")
+        for index, name in enumerate(sr.Microphone.list_microphone_names()):
+            print(f"[{index}] {name}")
+        print("-----------------------------\n")
 
     def listen(self):
         """
@@ -37,12 +44,13 @@ class SpeechToText:
                 print("\nListening...")
 
                 # Adjust for ambient noise only once
-                if not self.is_calibrated:
-                    self.recognizer.adjust_for_ambient_noise(
-                        source,
-                        duration=1
-                    )
-                    self.is_calibrated = True
+                # (Commented out to prevent overriding our manual sensitive threshold)
+                # if not self.is_calibrated:
+                #     self.recognizer.adjust_for_ambient_noise(
+                #         source,
+                #         duration=2
+                #     )
+                #     self.is_calibrated = True
 
                 audio = self.recognizer.listen(
                     source,
@@ -69,7 +77,7 @@ class SpeechToText:
 
         except sr.UnknownValueError:
             print("Could not understand audio.")
-            return None
+            return "__NOT_RECOGNIZED__"
 
         except sr.RequestError as e:
             print(f"Speech Recognition Service Error: {e}")

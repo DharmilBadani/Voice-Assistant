@@ -237,7 +237,7 @@ class JarvisGUI(tk.Tk):
             wrap="word",
             padx=18,
             pady=16,
-            font=("Consolas", 11),
+            font=("Segoe UI", 11),
             state="disabled"
         )
         self.history.grid(row=1, column=0, sticky="nsew", padx=18, pady=(0, 18))
@@ -419,10 +419,12 @@ class JarvisGUI(tk.Tk):
         def worker():
             command = listen()
 
-            if command:
+            if command == "__NOT_RECOGNIZED__":
+                self.output_queue.put(
+                    ("message", ("System", "Speech not recognized. Please try again."))
+                )
+            elif command:
                 self.output_queue.put(("voice_command", command))
-            else:
-                self.output_queue.put(("message", ("System", "No speech was recognized.")))
 
         self._start_worker(worker)
 

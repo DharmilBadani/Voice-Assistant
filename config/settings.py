@@ -14,9 +14,9 @@ ASSISTANT_NAME = "Jarvis"
 
 LANGUAGE = "en-US"
 
-LISTEN_TIMEOUT = 5
+LISTEN_TIMEOUT = 8
 
-PHRASE_TIME_LIMIT = 10
+PHRASE_TIME_LIMIT = 15
 
 # ------------------------------------------
 # Text To Speech Settings
