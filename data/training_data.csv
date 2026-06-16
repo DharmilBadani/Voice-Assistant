@@ -440,3 +440,27 @@ search data science on chrome,search_web
 search web for python,search_web
 search the web for programming tutorials,search_web
 google python in browser,search_web
+what is the cpu usage,get_cpu_usage
+how much cpu am i using,get_cpu_usage
+check cpu load,get_cpu_usage
+how is my processor doing,get_cpu_usage
+tell me cpu usage,get_cpu_usage
+what is my cpu usage at,get_cpu_usage
+how much battery is left,get_battery_status
+what is the battery percentage,get_battery_status
+check battery level,get_battery_status
+is the pc plugged in,get_battery_status
+tell me battery status,get_battery_status
+how much battery do i have,get_battery_status
+do i have enough free disk space,get_disk_space
+how much storage is left,get_disk_space
+check disk space,get_disk_space
+how much memory is left on my hard drive,get_disk_space
+tell me my free disk space,get_disk_space
+how much space is left on drive,get_disk_space
+what is the current time right now,get_time
+what is today's full date,get_date
+open the calculator app,open_app
+open the notepad app,open_app
+shutdown the pc now,shutdown
+restart the pc now,restart

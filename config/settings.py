@@ -137,7 +137,10 @@ SUPPORTED_INTENTS = [
     "lock",
     "sleep",
     "logout",
-    "list_capabilities"
+    "list_capabilities",
+    "get_cpu_usage",
+    "get_battery_status",
+    "get_disk_space"
 ]
 
 # ==========================================

@@ -14,6 +14,7 @@ sys.path.append(PROJECT_ROOT)
 from sklearn.pipeline import Pipeline
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.svm import SVC
+from sklearn.calibration import CalibratedClassifierCV
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score
 
@@ -55,6 +56,7 @@ X_train, X_test, y_train, y_test = train_test_split(
     X,
     y,
     test_size=0.2,
+    stratify=y,
     random_state=42
 )
 
@@ -66,14 +68,21 @@ model = Pipeline(
     [
         (
             "tfidf",
-            TfidfVectorizer(ngram_range=(1, 2))
+            TfidfVectorizer(
+                ngram_range=(1, 3),
+                sublinear_tf=True
+            )
         ),
         (
             "classifier",
-            SVC(
-                kernel="linear",
-                probability=True,
-                random_state=42
+            CalibratedClassifierCV(
+                SVC(
+                    kernel="linear",
+                    C=10.0,
+                    random_state=42
+                ),
+                cv=3,
+                ensemble=False
             )
         )
     ]

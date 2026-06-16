@@ -32,6 +32,12 @@ from actions.system_control import (
     handle_system_command
 )
 
+from actions.system_monitor import (
+    get_cpu_usage,
+    get_battery_status,
+    get_disk_space
+)
+
 from utils.logger import (
     log_command
 )
@@ -394,6 +400,24 @@ def process_command(command, confirmation_callback=None):
         print(f"Response : {response}")
 
         speak(response)
+
+        return True
+
+    elif intent == "get_cpu_usage":
+
+        speak(get_cpu_usage())
+
+        return True
+
+    elif intent == "get_battery_status":
+
+        speak(get_battery_status())
+
+        return True
+
+    elif intent == "get_disk_space":
+
+        speak(get_disk_space())
 
         return True
 
